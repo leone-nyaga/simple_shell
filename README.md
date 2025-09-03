@@ -4,7 +4,7 @@
 
 Write a simple UNIX command interpreter.
 
-![Gates of shell]()
+![Gates of shell](https://github.com/leone-nyaga/simple_shell/blob/master/images/image_2025-09-03_234356860.png)
 
 ^ “The Gates of Shell”, by [Spencer Cheng](https://x.com/spencerhcheng/status/855104635069054977), featuring [Julien Barbier](https://x.com/julienbarbier42)
 
